@@ -5,7 +5,7 @@ All videos use the clips' own natural audio (no music). Cuts are edited tight (n
 
 | Final | Clips (Higgsfield job IDs) |
 |---|---|
-| V1_dog_moms.mp4 (12.3s) | hook 3-2-1 `a6830f67-a381-4f3d-a573-d8fc8437d727` (realistic hand release), kitchen puppies `7e7a5d17-b318-4f45-acf7-ab4a5316875e`, husky+beagle `426ce04a-9d13-4bf6-aa3d-3c90e503c733` |
+| V1_dog_moms.mp4 (12.3s) | hook 3-2-1 `a6830f67-a381-4f3d-a573-d8fc8437d727` (realistic hand release), kitchen puppies `7e7a5d17-b318-4f45-acf7-ab4a5316875e`, patio lab juke `43d98360-b5c9-4a3c-8592-33d412e75bf4`, husky+beagle `426ce04a-9d13-4bf6-aa3d-3c90e503c733` |
 | V2_christmas_gift.mp4 (7s) | `6e28641a-b8ef-4677-abf0-adfc811d8a43` |
 | V3_snow_golden.mp4 (7.1s) | `d9331a19-ecea-4db4-9893-6ae4c6f872f3` (4.2–6.1s cut out: snake rearing/vanishing) |
 | V4_concept_vs_product.mp4 (17.4s) | concept (cardboard snake) `a50dddde-208e-4991-a4db-2a46c2596a7a`, unbox `c6392250-a621-4dd9-8de5-55408c2fc929`, hallway `7835b96f-5080-40d2-8a3b-c2292c7e391f`, kitchen puppy `b8670733-165b-4484-a19e-22506353acdf` (0–1.8s only), aussie `0a132235-e8da-4f02-b091-9939d6ce5fb3` |
@@ -20,3 +20,4 @@ All videos use the clips' own natural audio (no music). Cuts are edited tight (n
 | rc-broll/RC4_kid_driving_corgi.mp4 | `4b177685-7ed0-42af-b467-9c69757556de` |
 | rc-broll/KID1_girl_remote_puppy_brother.mp4 | `d8d6d9da-876f-430c-840e-b702d63a0f57` |
 | rc-broll/KID2_boy_remote_kitchen_puppy.mp4 | `73abb85d-c2d7-48c2-ae72-697e79ccadbb` |
+| rc-broll/PATIO_lab_juke_catch.mp4 | `43d98360-b5c9-4a3c-8592-33d412e75bf4` |
