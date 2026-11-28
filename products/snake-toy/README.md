@@ -14,3 +14,13 @@ Motion-sensing, USB-rechargeable slithering snake toy (red coral-snake style, hi
 | masters/02-golden-retriever-playbow.png | ae135751-6cce-4df1-b01b-3c9197d04ebf |
 | masters/03-frenchie-startled.png | 35e4d330-4177-4ac8-9e13-1da95f8e3c61 |
 | masters/04-beagle-usb-charging.png | b00b0703-6ac6-4f55-a80f-48a0cda23b0c |
+
+## Brand: SlitherPup (remote control snake, small black 4-way remote)
+
+## Clean product masters (use these as video refs)
+| File | Higgsfield job ID |
+|---|---|
+| product/snake-clean.png | 056d1e72-cd44-4eaa-89a3-966a6e719d8d |
+| product/snake-with-remote.png | 9e7effff-95f1-4387-b179-9406b572869a |
+| product/box-slitherpup.png (current box) | d8641a99-341d-4c7f-acd7-d804192a8a0f |
+| product/box-v1-generic.png (retired) | 1ab89760-c040-4563-b601-a76fb6572abb |
