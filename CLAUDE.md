@@ -12,3 +12,13 @@ Design every box for the buyer (dog mom / dog dad / dog owner), never as a spec 
 - Before showing it, ask honestly: would this stop a dog owner mid-scroll? If not, say so and fix it.
 
 Reference: `products/snake-toy/product/box-slitherpup.png` is the approved example.
+
+## Generated video QC (every clip, every time, before showing it)
+Watch every generated clip frame by frame (at least 4 fps strips, plus zoomed crops of hands, faces, paws and the product) and ask: does this make sense, does it look real, is every movement realistic?
+If any of these show up, flag it to the user with the timestamp and a proposed fix, and only re-render after the user approves (never re-render on your own):
+- Awkward or physically impossible motion: sliding/floating dogs, moonwalking, teleporting, limbs passing through objects, unnatural speed.
+- Morphing or warping: extra or missing legs/paws/fingers, faces melting, the dog changing breed or color mid-clip, objects appearing from nothing.
+- Product errors: the toy changing shape, size, color or pattern, wrong box print, extra or duplicated toys.
+- Story errors: beats out of order, action that doesn't make sense, the wrong animal or person versus the rest of the video.
+- Stray objects or artifacts in frame (random devices, text, logos, watermarks).
+Say what was checked, what is wrong, and what you propose; wait for the go-ahead before spending credits on a fix. Never ship a clip with a known flaw without flagging it.
