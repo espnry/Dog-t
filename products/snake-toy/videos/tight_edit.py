@@ -29,8 +29,8 @@ def build(name, segs, caps):
     return starts, total
 
 # V1: hook (countdown kept), kitchen puppies charge, beagle pounce
-build("V1_dog_moms", [("V1A4", 0.3, 5.2), ("V1B", 1.9, 3.85), ("V1C", 2.0, 4.0)],
-      [("c1a.png", 150, 0, 6.85), ("c1b.png", 760, 6.85, None)])
+build("V1_dog_moms", [("V1A6", 0.3, 5.9), ("V1B", 1.9, 3.85), ("V1C", 2.0, 4.0)],
+      [("c1a.png", 150, 0, 7.55), ("c1b.png", 760, 7.55, None)])
 # V2: puppy walks in -> play bow, pounce, carry, flop
 build("V2_christmas_gift", [("V2", 0.2, 1.2), ("V2", 3.3, 6.75)], [("c2.png", 150, 0, None)])
 # V3: door -> golden sniffs/noses snake, then catch-up near snowman
