@@ -1,7 +1,7 @@
 # SlitherPup videos
 
 All clips: Seedance 2.5, 720p, 9:16. Captions burned in with `caption.py` (Inter SemiBold + Noto Color Emoji).
-V1 uses the clips' own audio (countdown + laughs). V2–V5 use the source videos' music; V2 also has her laughing mixed in.
+All videos use the clips' own natural audio (no music); music is added in the edit.
 
 | Final | Clips (Higgsfield job IDs) |
 |---|---|
