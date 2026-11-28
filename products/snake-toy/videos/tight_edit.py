@@ -20,7 +20,7 @@ def build(name, segs, caps):
         idx = len(segs) + k
         inputs += ["-i", os.path.join(S, png)]
         t1 = total if t1 is None else t1
-        fc.append(f"[{cur}][{idx}:v]overlay=0:{y}:enable='between(t,{t0:.2f},{t1:.2f})'[c{k}]")
+        fc.append(f"[{cur}][{idx}:v]overlay=0:{y}:enable='gte(t,{t0:.2f})*lt(t,{t1:.2f})'[c{k}]")
         cur = f"c{k}"
     out = os.path.join(S, "final", name + ".mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc),
@@ -37,9 +37,9 @@ build("V2_christmas_gift", [("V2", 0.2, 1.2), ("V2", 3.3, 6.75)], [("c2.png", 15
 build("V3_snow_golden", [("V3", 0.9, 3.3), ("V3", 6.1, 8.3)], [("c3.png", 150, 0, None)])
 # V4: concept / vs / product montage
 st, tot = build("V4_concept_vs_product",
-      [("V4A", 0.0, 1.0), ("V4A", 2.0, 3.5), ("V4B", 0.0, 1.1), ("V4B", 1.9, 3.3),
+      [("V4A2", 0.0, 1.1), ("V4A2", 2.1, 2.6), ("V4A2", 3.9, 4.9), ("V4B", 0.0, 1.1), ("V4B", 1.9, 3.3),
        ("V4C", 0.9, 2.1), ("V4C", 3.2, 3.9), ("V4D2", 0.3, 1.8), ("V4E", 1.3, 4.0)],
-      [("c4a.png", 360, 0, 2.5), ("c4b.png", 230, 2.5, 5.0), ("c4c.png", 360, 5.0, 9.0), ("c4d.png", 360, 9.0, None)])
+      [("c4a.png", 360, 0, 2.6), ("c4b.png", 230, 2.6, 5.1), ("c4c.png", 360, 5.1, 9.1), ("c4d.png", 360, 9.1, None)])
 # V5: box toss + unbox to nose, carpet run past lens, mouth close-up
 build("V5_dog_parents", [("V5A3", 0.6, 4.4), ("V5B", 2.3, 3.95), ("V5C", 0.0, 2.2)],
       [("c5a.png", 200, 0, 3.8), ("c5b.png", 200, 3.8, 5.45), ("c5c.png", 200, 5.45, None)])
