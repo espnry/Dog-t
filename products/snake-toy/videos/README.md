@@ -1,7 +1,7 @@
 # SlitherPup videos
 
 All clips: Seedance 2.5, 720p, 9:16. Captions burned in with `caption.py` (Inter SemiBold + Noto Color Emoji).
-All videos use the clips' own natural audio (no music); music is added in the edit.
+All videos use the clips' own natural audio (no music). Cuts are edited tight (no dead space) with `tight_edit.py`; lengths: V1 8.9s, V2 4.5s, V3 4.6s, V4 11.1s, V5 7.7s.
 
 | Final | Clips (Higgsfield job IDs) |
 |---|---|

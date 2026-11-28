@@ -13,6 +13,14 @@ Design every box for the buyer (dog mom / dog dad / dog owner), never as a spec 
 
 Reference: `products/snake-toy/product/box-slitherpup.png` is the approved example.
 
+## Edit tight: no dead space (every video, every time, before sending)
+Viewers swipe away at the first dull second, so every final cut is edited tight before it is sent:
+- Start on motion or the hook beat; trim slow walk-ins, empty frames and settling camera at the head of each clip.
+- Cut out holds where nothing changes (dog standing still, empty hallway, slow reaching into a box, legs-only frames after the action exits).
+- End each shot on its payoff (pounce, catch, face to lens) and cut before it lingers; jump cuts are fine, it's UGC.
+- Keep any beat the story needs (e.g. the 3-2-1 countdown, the box reveal), just shortened.
+- After the re-edit, QC the cut at 4 fps for leftover dead space and re-time captions to the new cut.
+
 ## Generated video QC (every clip, every time, before showing it)
 Watch every generated clip frame by frame (at least 4 fps strips, plus zoomed crops of hands, faces, paws and the product) and ask: does this make sense, does it look real, is every movement realistic?
 If any of these show up, flag it to the user with the timestamp and a proposed fix, and only re-render after the user approves (never re-render on your own):
