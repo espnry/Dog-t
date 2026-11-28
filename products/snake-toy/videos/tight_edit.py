@@ -34,7 +34,7 @@ build("V1_dog_moms", [("V1A6", 0.3, 5.9), ("V1B", 1.9, 3.85), ("PATIO", 1.0, 4.9
 # V2: puppy walks in -> play bow, pounce, carry, flop
 build("V2_christmas_gift", [("V2", 0.2, 1.2), ("V2", 3.3, 6.75)], [("c2.png", 150, 0, None)])
 # V3: door -> golden sniffs/noses snake, then catch-up near snowman
-build("V3_snow_golden", [("V3", 0.9, 3.3), ("V3", 6.1, 8.3)], [("c3.png", 150, 0, None)])
+build("V3_snow_golden", [("V3d", 0.2, 5.0)], [("c3.png", 150, 0, None)])
 # V4: concept / vs / product montage
 st, tot = build("V4_concept_vs_product",
       [("V4A2", 0.0, 1.1), ("V4A2", 2.1, 2.6), ("V4A2", 3.9, 4.9), ("V4B", 0.0, 1.1), ("V4B", 1.9, 3.3),
