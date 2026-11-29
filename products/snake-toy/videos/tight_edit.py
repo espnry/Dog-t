@@ -32,7 +32,7 @@ def build(name, segs, caps):
 build("V1_dog_moms", [("V1A6", 0.3, 5.9), ("V1B", 1.9, 3.85), ("PATIO", 1.0, 4.9), ("V1C", 2.0, 4.0)],
       [("c1a.png", 150, 0, 11.45), ("c1b.png", 760, 11.45, None)])
 # V2: puppy walks in -> play bow, pounce, carry, flop
-build("V2_christmas_gift", [("V2R2_4s", 0.0, 3.95), ("V2U1", 1.5, 4.9), ("V2U2", 1.4, 4.1), ("V2U3", 0.8, 5.0)], [("c2.png", 150, 0, None)])
+build("V2_christmas_gift", [("V2N", 0.0, 4.0), ("V2U1", 1.5, 4.9), ("V2U2", 1.4, 4.1), ("V2U3", 0.8, 5.0)], [("c2.png", 150, 0, None)])
 # V3: door -> golden sniffs/noses snake, then catch-up near snowman
 build("V3_snow_golden", [("V3d", 0.2, 5.0)], [("c3.png", 150, 0, None)])
 # V4: concept / vs / product montage
