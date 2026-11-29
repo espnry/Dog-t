@@ -7,4 +7,4 @@
 | B3_two_pitbulls.mp4 (4.5s) | `34332336-f94e-461b-be70-915bbdd7ea8d` |
 | B4_bully_christmas.mp4 (5.8s) | `1066fba0-eb67-4976-8e0a-5ea6acf21c8e` |
 | B5_if_you_have_a_dog.mp4 (13.4s) | store `03d0a5b6-dd2a-4fe6-bdde-37a809a0041f`, golden `6e770462-813f-43ea-8c70-1f003abab4e0`, black dog `781ca735-78ac-4713-a159-d776cddfe302`, doxie `5b278db6-9afb-41eb-b444-73b0606388a9` |
-| B6 (pending) | unbox `d31a33f0-13c5-46d7-a4e7-29b94ffea098` FLAGGED (blue heeler, not Weimaraner), hallway `13870899-3969-43f6-a312-4b3ad6a8a764` |
+| B6_every_dog_parent.mp4 (6.9s) | unbox `097c3c95-a010-406d-b1cc-3bc27665ae04` + hallway `13870899-3969-43f6-a312-4b3ad6a8a764` (2.4–5.9s) |
