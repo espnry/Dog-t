@@ -21,4 +21,3 @@ All videos use the clips' own natural audio (no music). Cuts are edited tight (n
 | rc-broll/KID1_girl_remote_puppy_brother.mp4 | `d8d6d9da-876f-430c-840e-b702d63a0f57` |
 | rc-broll/KID2_boy_remote_kitchen_puppy.mp4 | `73abb85d-c2d7-48c2-ae72-697e79ccadbb` |
 | rc-broll/PATIO_lab_juke_catch.mp4 | `43d98360-b5c9-4a3c-8592-33d412e75bf4` |
-| V3_snow_golden_original.mp4 (5.45s) | original snow take `d9331a19-ecea-4db4-9893-6ae4c6f872f3`, 0.9–4.15s (look + snake moves) + 6.1–8.3s |
