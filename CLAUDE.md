@@ -13,6 +13,9 @@ Design every box for the buyer (dog mom / dog dad / dog owner), never as a spec 
 
 Reference: `products/snake-toy/product/box-slitherpup.png` is the approved example.
 
+## Dog reaction: match the reference, make the dog have fun (every video)
+Owners buy based on how fun / how happy the toy makes their dog. Copy the reference video's type of reaction: the dog watches the toy for a short beat, the toy moves, then the dog lights up and plays (play bow, tail wagging, pouncing, chasing, grabbing it). A dog that only sniffs, stands, looks confused or walks past is a fail. When cross-referencing, check the reaction and the fun level, not just the camera and the dog breed.
+
 ## Edit tight: no dead space (every video, every time, before sending)
 Viewers swipe away at the first dull second, so every final cut is edited tight before it is sent:
 - Start on motion or the hook beat; trim slow walk-ins, empty frames and settling camera at the head of each clip.
