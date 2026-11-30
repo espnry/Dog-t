@@ -13,4 +13,5 @@ Camera matched by pinning each source scene as a Seedance video reference.
 
 ## Setting re-renders (1:1 room match)
 - B2 vase scene: re-rendered in the source's sunny wood-floor room with TV and windows. Job `daf58130-fb7b-4dc4-aff2-504faa966f71`. Known flaw: the vase holds green stems, then pink roses appear as it falls (about 0.3s).
+- B5 shelf grab: re-rendered from a reference with the caption and watermark erased, so the store shot is clean with no blur. Job `839c1059-cf6b-4bbb-bf24-1e598e161f7d`.
 - B5 golden mouth close-up: re-rendered in a lived-in living room with a couch. Job `425bd6a4-8f81-4093-8198-3c132f8a0162`.
