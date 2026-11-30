@@ -10,3 +10,7 @@ Camera matched by pinning each source scene as a Seedance video reference.
 | B4_bully_christmas.mp4 (5.7s) | `af10bb43-2b83-4d88-a43f-058074001638` |
 | B5_if_you_have_a_dog.mp4 (17.5s) | store `b6f415e0-eb27-4755-9c61-204ccf238bca` (top band blurred: baked source caption/watermark), golden mouth `6e770462-813f-43ea-8c70-1f003abab4e0`, golden play `e19611b1-4e99-4818-a0aa-7b83cef8a123`, labradoodle `ea8e4b24-1344-4226-a4ab-59e8df843c13`, doxie `5b278db6-9afb-41eb-b444-73b0606388a9` |
 | B6_every_dog_parent.mp4 (7.0s) | unbox `097c3c95-a010-406d-b1cc-3bc27665ae04` + hallway `1a4e3f85-36bf-4e6f-a110-464d3e06fc5a` (silver Weimaraner) |
+
+## Setting re-renders (1:1 room match)
+- B2 vase scene: re-rendered in the source's sunny wood-floor room with TV and windows. Job `daf58130-fb7b-4dc4-aff2-504faa966f71`. Known flaw: the vase holds green stems, then pink roses appear as it falls (about 0.3s).
+- B5 golden mouth close-up: re-rendered in a lived-in living room with a couch. Job `425bd6a4-8f81-4093-8198-3c132f8a0162`.
